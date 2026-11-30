@@ -1,0 +1,117 @@
+{
+  "dataset": "App Store 公开地区页面核查记录",
+  "checked_at": "2026-11-29T16:04:49.153428+08:00",
+  "maintainer": "自助小铺（diyapp.cc）",
+  "scope": "美国、香港、台湾地区公开目录与页面；不是设备实测可获取性、开发者服务资格或后续持续上架承诺。",
+  "methodology": "methodology.md",
+  "official_payment_reference": "https://support.apple.com/zh-cn/111741",
+  "payment_examples": [
+    {
+      "storefront": "us",
+      "currency": "USD",
+      "representative_option": "PayPal"
+    },
+    {
+      "storefront": "hk",
+      "currency": "HKD",
+      "representative_option": "AliPayHK"
+    },
+    {
+      "storefront": "tw",
+      "currency": "TWD",
+      "representative_option": "JKOPay"
+    }
+  ],
+  "observations": [
+    {
+      "checked_at": "2026-11-29T16:04:49.153428+08:00",
+      "storefront": "us",
+      "region": "美国",
+      "currency": "USD",
+      "app": "ChatGPT",
+      "app_id": 6448311069,
+      "developer": "OpenAI OpCo, LLC",
+      "lookup_found": true,
+      "lookup_http": 200,
+      "page_http": 200,
+      "page_url": "https://apps.apple.com/us/app/chatgpt/id6448311069",
+      "canonical": "https://apps.apple.com/us/app/chatgpt/id6448311069",
+      "observation": "本次目录检出且对应地区公开页面返回 200"
+    },
+    {
+      "checked_at": "2026-11-29T16:04:49.153428+08:00",
+      "storefront": "us",
+      "region": "美国",
+      "currency": "USD",
+      "app": "Claude",
+      "app_id": 6473753684,
+      "developer": "Anthropic PBC",
+      "lookup_found": true,
+      "lookup_http": 200,
+      "page_http": 200,
+      "page_url": "https://apps.apple.com/us/app/claude-by-anthropic/id6473753684",
+      "canonical": "https://apps.apple.com/us/app/claude-by-anthropic/id6473753684",
+      "observation": "本次目录检出且对应地区公开页面返回 200"
+    },
+    {
+      "checked_at": "2026-11-29T16:04:49.153428+08:00",
+      "storefront": "hk",
+      "region": "香港",
+      "currency": "HKD",
+      "app": "ChatGPT",
+      "app_id": 6448311069,
+      "developer": "OpenAI OpCo, LLC",
+      "lookup_found": false,
+      "lookup_http": 200,
+      "page_http": 404,
+      "page_url": "https://apps.apple.com/hk/app/chatgpt/id6448311069",
+      "canonical": null,
+      "observation": "本次目录未检出且对应地区公开页面返回 404"
+    },
+    {
+      "checked_at": "2026-11-29T16:04:49.153428+08:00",
+      "storefront": "hk",
+      "region": "香港",
+      "currency": "HKD",
+      "app": "Claude",
+      "app_id": 6473753684,
+      "developer": "Anthropic PBC",
+      "lookup_found": false,
+      "lookup_http": 200,
+      "page_http": 404,
+      "page_url": "https://apps.apple.com/hk/app/claude/id6473753684",
+      "canonical": null,
+      "observation": "本次目录未检出且对应地区公开页面返回 404"
+    },
+    {
+      "checked_at": "2026-11-29T16:04:49.153428+08:00",
+      "storefront": "tw",
+      "region": "台湾地区",
+      "currency": "TWD",
+      "app": "ChatGPT",
+      "app_id": 6448311069,
+      "developer": "OpenAI OpCo, LLC",
+      "lookup_found": true,
+      "lookup_http": 200,
+      "page_http": 200,
+      "page_url": "https://apps.apple.com/tw/app/chatgpt/id6448311069",
+      "canonical": "https://apps.apple.com/tw/app/chatgpt/id6448311069",
+      "observation": "本次目录检出且对应地区公开页面返回 200"
+    },
+    {
+      "checked_at": "2026-11-29T16:04:49.153428+08:00",
+      "storefront": "tw",
+      "region": "台湾地区",
+      "currency": "TWD",
+      "app": "Claude",
+      "app_id": 6473753684,
+      "developer": "Anthropic PBC",
+      "lookup_found": true,
+      "lookup_http": 200,
+      "page_http": 200,
+      "page_url": "https://apps.apple.com/tw/app/claude-by-anthropic/id6473753684",
+      "canonical": "https://apps.apple.com/tw/app/claude-by-anthropic/id6473753684",
+      "observation": "本次目录检出且对应地区公开页面返回 200"
+    }
+  ]
+}
