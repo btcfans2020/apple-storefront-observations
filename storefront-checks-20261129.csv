@@ -1,0 +1,7 @@
+checked_at,storefront,region,currency,app,app_id,developer,lookup_found,lookup_http,page_http,page_url,canonical,observation
+2026-11-29T16:04:49.153428+08:00,us,美国,USD,ChatGPT,6448311069,"OpenAI OpCo, LLC",True,200,200,https://apps.apple.com/us/app/chatgpt/id6448311069,https://apps.apple.com/us/app/chatgpt/id6448311069,本次目录检出且对应地区公开页面返回 200
+2026-11-29T16:04:49.153428+08:00,us,美国,USD,Claude,6473753684,Anthropic PBC,True,200,200,https://apps.apple.com/us/app/claude-by-anthropic/id6473753684,https://apps.apple.com/us/app/claude-by-anthropic/id6473753684,本次目录检出且对应地区公开页面返回 200
+2026-11-29T16:04:49.153428+08:00,hk,香港,HKD,ChatGPT,6448311069,"OpenAI OpCo, LLC",False,200,404,https://apps.apple.com/hk/app/chatgpt/id6448311069,,本次目录未检出且对应地区公开页面返回 404
+2026-11-29T16:04:49.153428+08:00,hk,香港,HKD,Claude,6473753684,Anthropic PBC,False,200,404,https://apps.apple.com/hk/app/claude/id6473753684,,本次目录未检出且对应地区公开页面返回 404
+2026-11-29T16:04:49.153428+08:00,tw,台湾地区,TWD,ChatGPT,6448311069,"OpenAI OpCo, LLC",True,200,200,https://apps.apple.com/tw/app/chatgpt/id6448311069,https://apps.apple.com/tw/app/chatgpt/id6448311069,本次目录检出且对应地区公开页面返回 200
+2026-11-29T16:04:49.153428+08:00,tw,台湾地区,TWD,Claude,6473753684,Anthropic PBC,True,200,200,https://apps.apple.com/tw/app/claude-by-anthropic/id6473753684,https://apps.apple.com/tw/app/claude-by-anthropic/id6473753684,本次目录检出且对应地区公开页面返回 200
