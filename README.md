@@ -13,6 +13,19 @@
 | `storefront-checks-20261129.json` | 同一批记录及元数据、官方付款方式差异示例 |
 | `storefront-checks-20261208.csv` | ChatGPT 与 Telegram Messenger 的美、港、台、日四区共八条观察，含版本、最低 iOS 与声明语言数 |
 | `storefront-checks-20261208.json` | 同一批观察、元数据与完整声明语言代码 |
+| `storefront-checks-20261212.csv` | Claude 与 CapCut 的美、港、台、日四区共八条观察，含版本、最低 iOS 与 lookup 声明语言数 |
+| `storefront-checks-20261212.json` | 同一批观察、元数据、完整声明语言代码与端点差异说明 |
+
+## 增量观察：2026-12-12
+
+核查时间为 2026-12-12 11:03（UTC+8），逐条原始时间保留在 CSV/JSON 中。本批新增八条组合记录，2026-11-29 与 2026-12-08 的四份历史数据文件均原样保留。
+
+| 应用与 App ID | 美国 | 香港 | 台湾地区 | 日本 | 检出地区的版本 / 最低 iOS / lookup 声明语言项数 |
+|---|---|---|---|---|---|
+| Claude by Anthropic · 6473753684 · Anthropic PBC | 目录检出；页面 200 | 目录未检出；页面 404 | 目录检出；页面 200 | 目录检出；页面 200 | 1.261209.19 / iOS 18.0 / 32 |
+| CapCut（海外版剪映）· 1500855883 · Bytedance Pte. Ltd | 目录检出；页面 200 | 目录检出；页面 200 | 目录检出；页面 200 | 目录检出；页面 200 | 20.5.0 / iOS 15.0 / 20 |
+
+Claude 香港记录的开发者、版本、系统与语言字段保持空值，不从其他地区复制。语言项数沿用 lookup 的原始代码数组长度，重复代码按原样保留；美区公开网页分别声明 Claude 34 项、CapCut 21 项，与 lookup 的差异单独记录，不将两个端点静默合并。目录条目与页面状态仅代表观察时点，不代替设备兼容性、应用登录或服务可用性测试。
 
 ## 增量观察：2026-12-08
 
@@ -53,6 +66,9 @@ ChatGPT 香港记录未返回版本、系统与语言字段，数据文件留空
 - [自助小铺：美区、港区、台区应用范围与付款方式核对](https://diyapp.cc/guide/hk-vs-us-vs-tw-apple-id)
 - [自助小铺：官方 ChatGPT iOS 身份、四区目录与系统要求核查](https://diyapp.cc/guide/download-chatgpt-ios)
 - [自助小铺：官方 Telegram Messenger iOS 身份、四区目录与系统要求核查](https://diyapp.cc/guide/download-telegram-ios)
+
+- [自助小铺：官方 Claude iOS 身份、四区目录与系统要求核查](https://diyapp.cc/guide/download-claude-ios)
+- [自助小铺：官方 CapCut（海外版剪映）iOS 身份、四区目录与版本核查](https://diyapp.cc/guide/download-capcut-ios)
 
 Apple 官方文档是平台规则的主要来源；本站指南是维护方的操作整理，二者不互相代替。链接均为干净参考 URL，不含活动跟踪参数。
 
