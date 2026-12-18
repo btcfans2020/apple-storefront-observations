@@ -15,6 +15,19 @@
 | `storefront-checks-20261208.json` | 同一批观察、元数据与完整声明语言代码 |
 | `storefront-checks-20261212.csv` | Claude 与 CapCut 的美、港、台、日四区共八条观察，含版本、最低 iOS 与 lookup 声明语言数 |
 | `storefront-checks-20261212.json` | 同一批观察、元数据、完整声明语言代码与端点差异说明 |
+| `storefront-checks-20261218.csv` | Google Gemini 与 Grok 的四区目录、版本、最低 iOS 与 lookup 声明语言项数 |
+| `storefront-checks-20261218.json` | 同一批观察、元数据和原始语言代码 |
+
+## 增量观察：2026-12-18
+
+同一应用按美国、香港、台湾地区与日本分别核查，共八条观察。逐条时间与来源保留在 CSV 和 JSON 中。
+
+| 应用与 App ID | 美国 | 香港 | 台湾地区 | 日本 | 版本 / 最低 iOS / lookup 声明语言项数 |
+|---|---|---|---|---|---|
+| Google Gemini · 6477489729 · Google LLC | 检出，200 | 检出，200 | 检出，200 | 检出，200 | 1.2026.4970303 / 18.2 / 70 |
+| Grok · 6670324846 · X Corp. | 检出，200 | 检出，200 | 检出，200 | 检出，200 | 1.4.77 / 17.4 / 38 |
+
+Gemini 的 lookup 开发者显示名为 Google，销售商为 Google LLC。语言项数按 Apple 返回的数组记录。实际安装、账号使用和订阅条件请分别核对官方说明。
 
 ## 增量观察：2026-12-12
 
@@ -69,6 +82,9 @@ ChatGPT 香港记录未返回版本、系统与语言字段，数据文件留空
 
 - [自助小铺：官方 Claude iOS 身份、四区目录与系统要求核查](https://diyapp.cc/guide/download-claude-ios)
 - [自助小铺：官方 CapCut（海外版剪映）iOS 身份、四区目录与版本核查](https://diyapp.cc/guide/download-capcut-ios)
+
+- [Google Gemini iOS 官方条目与四区核查](https://diyapp.cc/guide/download-gemini-ios)
+- [Grok iOS 官方条目与四区核查](https://diyapp.cc/guide/download-grok-ios)
 
 Apple 官方文档是平台规则的主要来源；本站指南是维护方的操作整理，二者不互相代替。链接均为干净参考 URL，不含活动跟踪参数。
 
